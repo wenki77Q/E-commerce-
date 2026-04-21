@@ -1,0 +1,213 @@
+{
+  "page": {
+    "show_sections": [
+      "hero",
+      "introduce",
+      "benefits",
+      "usage",
+      "features",
+      "faq",
+      "cta"
+    ],
+    "sections": {
+      "hero": {
+        "id": "hero",
+        "title": "生成真正适合电商转化的商品图",
+        "highlight_text": "适合电商转化",
+        "description": "输入商品信息或上传参考图，<strong>ProductShot AI</strong> 会把它转成适合平台主图、详情页、落地页与广告投放的专业视觉。",
+        "announcement": {
+          "title": "为电商团队、独立卖家与增长营销场景而设计",
+          "url": "/#introduce"
+        },
+        "tip": "不需要自己反复写长 prompt。给出商品要点，选好视觉方向，就能快速生成可投放、可上架的商品图。",
+        "buttons": [
+          {
+            "title": "查看流程",
+            "icon": "WandSparkles",
+            "url": "/#usage",
+            "target": "_self",
+            "variant": "default"
+          },
+          {
+            "title": "查看功能",
+            "icon": "Sparkles",
+            "url": "/#features",
+            "target": "_self",
+            "variant": "outline"
+          }
+        ],
+        "show_avatars": false,
+        "background_image": {
+          "src": "/imgs/bg/tree.jpg",
+          "alt": "abstract background"
+        }
+      },
+      "introduce": {
+        "block": "features",
+        "id": "introduce",
+        "title": "围绕电商商品图工作流设计",
+        "description": "不管你是在做单个 SKU 上新，还是在维护一个持续更新的商品目录，ProductShot AI 都能帮你把原始商品信息更快转成具备商业质感的视觉素材。",
+        "items": [
+          {
+            "title": "平台主图",
+            "description": "生成更统一、更利于点击和转化的商品主图，适合类目页、搜索结果页与平台列表展示。",
+            "icon": "Store"
+          },
+          {
+            "title": "详情页与落地页",
+            "description": "快速生成详情页首图、活动页主视觉以及承接页所需的商品展示图。",
+            "icon": "LayoutPanelTop"
+          },
+          {
+            "title": "广告与社媒素材",
+            "description": "更快尝试不同风格方向，为广告投放、社媒上新和节日活动准备素材。",
+            "icon": "Megaphone"
+          }
+        ],
+        "className": "bg-muted"
+      },
+      "benefits": {
+        "block": "features",
+        "id": "benefits",
+        "title": "为什么比手写 prompt 更高效",
+        "description": "ProductShot AI 保留了电商团队真正关心的控制项，同时减少重复搭建 prompt 和反复试错的成本。",
+        "items": [
+          {
+            "title": "预设优先的工作方式",
+            "description": "直接用风格、背景和构图预设，不用每次都从头拼一大段 prompt。",
+            "icon": "SlidersHorizontal"
+          },
+          {
+            "title": "支持参考图生成",
+            "description": "上传真实商品图后，可以更好保留商品外形、包装和品牌信息，同时提升最终视觉表现。",
+            "icon": "Images"
+          },
+          {
+            "title": "更快的迭代节奏",
+            "description": "无论是新品上架、素材翻新还是广告测试，都能更快尝试新方向，不必再等完整拍摄或设计轮次。",
+            "icon": "RefreshCw"
+          }
+        ]
+      },
+      "usage": {
+        "block": "features-step",
+        "id": "usage",
+        "label": "使用流程",
+        "title": "从商品信息到可用素材，只要四步",
+        "description": "整个体验更像一个聚焦的 AI 产品，而不是一个需要你自己拼命调参的通用工具。",
+        "items": [
+          {
+            "title": "填写商品信息",
+            "description": "输入商品名、材质、包装、卖点以及你想在画面中强调的商业价值点。",
+            "icon": "Package"
+          },
+          {
+            "title": "选择视觉方向",
+            "description": "根据销售渠道和投放目标，选择风格、背景、构图和画幅比例。",
+            "icon": "SwatchBook"
+          },
+          {
+            "title": "调用 AI 生成",
+            "description": "既可以直接文生图，也可以上传参考图，在保留真实商品特征的基础上升级视觉表现。",
+            "icon": "Sparkles"
+          },
+          {
+            "title": "下载并发布",
+            "description": "检查结果图，下载后直接进入你的上架、详情页搭建或广告投放流程。",
+            "icon": "Download"
+          }
+        ],
+        "className": "bg-muted"
+      },
+      "features": {
+        "id": "features",
+        "title": "围绕电商商品图生成打磨的核心能力",
+        "description": "重点不是做泛用型 AI 作图，而是更快产出可用于转化的商品视觉。",
+        "items": [
+          {
+            "title": "文生商品图与参考图生成",
+            "description": "既能从简短商品描述开始，也能上传真实商品图，兼顾效率与商品还原度。",
+            "icon": "WandSparkles"
+          },
+          {
+            "title": "电商场景 Prompt 预设",
+            "description": "内置风格、背景和构图预设，专门面向商业商品图而不是泛艺术创作。",
+            "icon": "Palette"
+          },
+          {
+            "title": "画幅比例控制",
+            "description": "支持方图、竖图、横幅等常见比例，适配平台缩略图、详情页和广告位。",
+            "icon": "Crop"
+          },
+          {
+            "title": "自动拼装商业 Prompt",
+            "description": "系统会根据你的商品信息自动生成更完整的商业商品图 prompt，减少人工试错。",
+            "icon": "FileText"
+          },
+          {
+            "title": "更顺滑的生成反馈",
+            "description": "可查看生成进度和状态，让团队在一个连续流程中快速完成迭代。",
+            "icon": "Clock3"
+          },
+          {
+            "title": "下载即用的结果",
+            "description": "结果图生成后即可下载，直接用于商品上架、详情页搭建或广告素材制作。",
+            "icon": "Download"
+          }
+        ]
+      },
+      "faq": {
+        "id": "faq",
+        "title": "电商团队最常先问的几个问题",
+        "description": "下面的回答重点围绕产品体验本身，以及团队在接入新 AI 工作流前最关心的实际问题。",
+        "items": [
+          {
+            "question": "哪些商品适合用这个工具生成图片？",
+            "answer": "ProductShot AI 适合包装类商品、美妆个护、健康品、食品饮料、配件、家居用品等多数电商品类。只要商品信息清晰，或者你能提供参考图，通常都能获得更稳定的结果。"
+          },
+          {
+            "question": "能保留真实包装和商品外形吗？",
+            "answer": "可以。使用参考图模式时，你可以上传真实商品图，让模型尽量贴近原始商品外形、包装结构和品牌露出。"
+          },
+          {
+            "question": "只能生成白底图吗？",
+            "answer": "不是。白底图是其中一种常见场景，你也可以生成更有品牌感的渐变背景、生活方式场景图或广告感更强的商品视觉。"
+          },
+          {
+            "question": "我需要自己写很复杂的 prompt 吗？",
+            "answer": "不需要。这个产品就是为了减少手写 prompt 的负担而设计的，大多数场景只需要填写商品信息并选择预设即可。"
+          },
+          {
+            "question": "生成的图片可以直接用于上架和广告吗？",
+            "answer": "这取决于你的业务规范、底层模型服务商的使用规则，以及你对上传素材本身是否拥有相应权利。正式大规模发布前，建议先确认适用的内容与商用规则。"
+          },
+          {
+            "question": "团队应该怎么把它接进日常流程？",
+            "answer": "多数团队会把它用于新品提案、上新素材、广告变体测试和存量商品图更新。搭配清晰的商品信息和可复用的品牌规范，效果通常更稳定。"
+          }
+        ]
+      },
+      "cta": {
+        "id": "cta",
+        "title": "少一次冗长创意轮次，更快拿到可用商品图",
+        "description": "打开生成器，输入商品信息或上传参考图，把一个简短需求更快变成适合电商场景的专业视觉。",
+        "buttons": [
+          {
+            "title": "打开生成器",
+            "url": "/#hero",
+            "target": "_self",
+            "icon": "Sparkles"
+          },
+          {
+            "title": "查看常见问题",
+            "url": "/#faq",
+            "target": "_self",
+            "variant": "outline",
+            "icon": "CircleHelp"
+          }
+        ],
+        "className": "bg-muted"
+      }
+    }
+  }
+}

@@ -1,0 +1,213 @@
+{
+  "page": {
+    "show_sections": [
+      "hero",
+      "introduce",
+      "benefits",
+      "usage",
+      "features",
+      "faq",
+      "cta"
+    ],
+    "sections": {
+      "hero": {
+        "id": "hero",
+        "title": "Generate ecommerce product images that look ready to sell",
+        "highlight_text": "ready to sell",
+        "description": "Describe your product or upload a reference photo. <strong>ProductShot AI</strong> turns it into polished visuals for marketplaces, product detail pages, landing pages, and ad creatives.",
+        "announcement": {
+          "title": "Built for ecommerce teams, solo sellers, and performance marketers",
+          "url": "/#introduce"
+        },
+        "tip": "No prompt engineering required. Start with a product brief, choose a visual direction, and generate listing-ready assets in minutes.",
+        "buttons": [
+          {
+            "title": "See Workflow",
+            "icon": "WandSparkles",
+            "url": "/#usage",
+            "target": "_self",
+            "variant": "default"
+          },
+          {
+            "title": "Explore Features",
+            "icon": "Sparkles",
+            "url": "/#features",
+            "target": "_self",
+            "variant": "outline"
+          }
+        ],
+        "show_avatars": false,
+        "background_image": {
+          "src": "/imgs/bg/tree.jpg",
+          "alt": "abstract background"
+        }
+      },
+      "introduce": {
+        "block": "features",
+        "id": "introduce",
+        "title": "Built for modern ecommerce image workflows",
+        "description": "Whether you are launching one SKU or managing a large catalog, ProductShot AI helps you move from raw product information to clean commercial visuals without a long creative cycle.",
+        "items": [
+          {
+            "title": "Marketplace listings",
+            "description": "Create clean, conversion-friendly product images that look consistent across category grids and listing pages.",
+            "icon": "Store"
+          },
+          {
+            "title": "Product detail pages",
+            "description": "Generate main hero images and supporting visuals for PDPs, launch pages, and conversion sections.",
+            "icon": "LayoutPanelTop"
+          },
+          {
+            "title": "Paid ads and social",
+            "description": "Produce fresh creative directions for paid media, social launches, and seasonal campaign assets faster.",
+            "icon": "Megaphone"
+          }
+        ],
+        "className": "bg-muted"
+      },
+      "benefits": {
+        "block": "features",
+        "id": "benefits",
+        "title": "Why teams switch from manual prompt writing",
+        "description": "ProductShot AI keeps the controls ecommerce teams care about, while removing the repetitive setup work that slows down content production.",
+        "items": [
+          {
+            "title": "Preset-first workflow",
+            "description": "Use style, background, and shot presets instead of rebuilding the same prompt structure every time.",
+            "icon": "SlidersHorizontal"
+          },
+          {
+            "title": "Reference-image support",
+            "description": "Upload real product photos to preserve shape, packaging, and branding while upgrading the final presentation.",
+            "icon": "Images"
+          },
+          {
+            "title": "Faster iteration loops",
+            "description": "Try new visual directions for launches, refreshes, and ads without waiting on another full creative round.",
+            "icon": "RefreshCw"
+          }
+        ]
+      },
+      "usage": {
+        "block": "features-step",
+        "id": "usage",
+        "label": "Workflow",
+        "title": "From product brief to polished asset in four steps",
+        "description": "The product experience is built to feel like a focused AI tool, not a generic prompt playground.",
+        "items": [
+          {
+            "title": "Describe the product",
+            "description": "Enter the product name, important materials, packaging, and selling points you want the image to emphasize.",
+            "icon": "Package"
+          },
+          {
+            "title": "Choose a visual direction",
+            "description": "Pick a style, background, shot type, and aspect ratio based on your sales channel or campaign goal.",
+            "icon": "SwatchBook"
+          },
+          {
+            "title": "Generate with AI",
+            "description": "Create polished ecommerce visuals from text alone or use a reference image to keep the real product identity.",
+            "icon": "Sparkles"
+          },
+          {
+            "title": "Download and publish",
+            "description": "Review the generated result, download the final image, and move it into your storefront, PDP, or ad workflow.",
+            "icon": "Download"
+          }
+        ],
+        "className": "bg-muted"
+      },
+      "features": {
+        "id": "features",
+        "title": "Everything you need for ecommerce product image generation",
+        "description": "The experience is tailored to conversion-focused visuals instead of generic art generation.",
+        "items": [
+          {
+            "title": "Text-to-image and reference-image modes",
+            "description": "Start from a simple product brief or upload real product shots when you need stronger product fidelity.",
+            "icon": "WandSparkles"
+          },
+          {
+            "title": "Ecommerce-specific prompt presets",
+            "description": "Use built-in style, background, and composition presets designed for commercial product imagery.",
+            "icon": "Palette"
+          },
+          {
+            "title": "Aspect-ratio control",
+            "description": "Generate outputs for square thumbnails, portrait product cards, social crops, and wide hero banners.",
+            "icon": "Crop"
+          },
+          {
+            "title": "Commercial prompt assembly",
+            "description": "The app assembles a production-ready prompt from your product details so teams spend less time prompting manually.",
+            "icon": "FileText"
+          },
+          {
+            "title": "Fast generation feedback",
+            "description": "Track generation progress, see status updates, and keep iteration moving without leaving the workspace.",
+            "icon": "Clock3"
+          },
+          {
+            "title": "Download-ready results",
+            "description": "Review the final image, download it immediately, and move it into your ecommerce publishing workflow.",
+            "icon": "Download"
+          }
+        ]
+      },
+      "faq": {
+        "id": "faq",
+        "title": "Questions ecommerce teams usually ask first",
+        "description": "The answers below focus on the product experience and the practical limits teams care about before adopting a new AI workflow.",
+        "items": [
+          {
+            "question": "What kind of products can I generate images for?",
+            "answer": "ProductShot AI is designed for packaged goods, beauty, wellness, food, accessories, home products, and many other ecommerce categories. The best results come from providing clear product details or a clean reference image."
+          },
+          {
+            "question": "Can I keep the real packaging and product shape?",
+            "answer": "Yes. In reference-image mode, you can upload actual product photos so the model keeps the real product silhouette, packaging, and branding closer to the source material."
+          },
+          {
+            "question": "Is this meant for white-background images only?",
+            "answer": "No. White-background output is supported, but you can also generate richer brand scenes, soft gradients, lifestyle environments, and ad-style compositions."
+          },
+          {
+            "question": "Do I need to write advanced prompts myself?",
+            "answer": "No. The product is built around structured inputs and ecommerce presets, so most users can create strong outputs without manually writing long prompts."
+          },
+          {
+            "question": "Can I use the generated images in listings and ads?",
+            "answer": "That depends on your business policies, the underlying model provider, and the rights you have to any uploaded reference material. You should review the applicable usage rules before publishing at scale."
+          },
+          {
+            "question": "How should my team use ProductShot AI in practice?",
+            "answer": "Most teams use it for fast concepting, SKU launch visuals, ad variations, and ongoing listing refreshes. It works best when paired with clear product details and reusable brand guidelines."
+          }
+        ]
+      },
+      "cta": {
+        "id": "cta",
+        "title": "Create better product visuals without another long creative cycle",
+        "description": "Open the generator, describe the product, and turn a short brief or a reference photo into polished ecommerce imagery.",
+        "buttons": [
+          {
+            "title": "Open the Generator",
+            "url": "/#hero",
+            "target": "_self",
+            "icon": "Sparkles"
+          },
+          {
+            "title": "Read the FAQ",
+            "url": "/#faq",
+            "target": "_self",
+            "variant": "outline",
+            "icon": "CircleHelp"
+          }
+        ],
+        "className": "bg-muted"
+      }
+    }
+  }
+}

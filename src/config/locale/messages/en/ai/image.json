@@ -1,0 +1,136 @@
+{
+  "metadata": {
+    "title": "AI Ecommerce Product Image Generator",
+    "description": "Generate professional ecommerce-ready product photos with embedded prompt presets, polished backgrounds, and premium commercial styling."
+  },
+  "page": {
+    "title": "AI Ecommerce Product Image Generator",
+    "description": "Describe what you are selling, choose a visual style and background, and generate polished product images for storefronts, landing pages, and ads."
+  },
+  "generator": {
+    "title": "AI Ecommerce Product Image Generator",
+    "description": "Built for modern ecommerce workflows with style presets, background presets, shot controls, aspect ratio, quality, and reference-image support.",
+    "preview_description": "Your final image will appear here after generation. The product details and preset selections shape the final commercial prompt.",
+    "tabs": {
+      "text-to-image": "Text to Product Image",
+      "image-to-image": "Reference to Product Image"
+    },
+    "form": {
+      "provider": "Provider",
+      "model": "Model",
+      "select_provider": "Select Provider",
+      "select_model": "Select Model",
+      "product_name": "What are you selling?",
+      "product_name_placeholder": "Example: stainless steel tumbler, scented candle, protein bar box",
+      "product_details": "Product Details",
+      "product_details_placeholder": "Describe material, color, packaging, finish, target audience, and any premium cues you want to emphasize.",
+      "reference_image": "Reference Image",
+      "reference_image_placeholder": "Upload product photos to preserve product shape and packaging while improving the creative direction",
+      "some_images_failed_to_upload": "Some images failed to upload, please delete them and re-upload",
+      "style": "Visual Style",
+      "style_hint": "Inspired by how top tools expose presets for style control",
+      "background": "Background Direction",
+      "background_hint": "Quick-select ready-made scene prompts for ecommerce campaigns",
+      "shot": "Shot Type",
+      "shot_hint": "Choose the composition most aligned with your sales channel",
+      "aspect_ratio": "Aspect Ratio",
+      "quality": "Quality",
+      "thinking_level": "Reasoning Depth",
+      "extra_requirements": "Extra Requirements",
+      "extra_requirements_placeholder": "Optional: mention props, color mood, seasonal cues, target platform, or constraints like no people / no clutter.",
+      "prompt_preview": "Generated Prompt Preview",
+      "prompt_preview_hint": "This prompt is assembled from your product input and preset selections before being sent to the model.",
+      "prompt_too_long": "The generated prompt is too long. Shorten the product details or extra requirements."
+    },
+    "styles": {
+      "clean_studio": "Clean Studio",
+      "clean_studio_description": "Balanced, polished, catalog-friendly studio lighting for broad ecommerce usage.",
+      "luxury_editorial": "Luxury Editorial",
+      "luxury_editorial_description": "Dramatic premium lighting and upscale art direction for luxury SKUs.",
+      "natural_lifestyle": "Natural Lifestyle",
+      "natural_lifestyle_description": "Warm, believable lifestyle presentation with a premium direct-to-consumer feel.",
+      "beauty_minimal": "Beauty Minimal",
+      "beauty_minimal_description": "Soft, refined, minimal styling for skincare, cosmetics, and wellness products.",
+      "tech_premium": "Tech Premium",
+      "tech_premium_description": "Sharper reflections and controlled highlights for devices and sleek hardware.",
+      "food_commercial": "Food Commercial",
+      "food_commercial_description": "Appetizing commercial styling for food, beverage, and packaging visuals."
+    },
+    "backgrounds": {
+      "pure_white": "Pure White",
+      "pure_white_description": "Marketplace-safe white backdrop with subtle studio shadow.",
+      "soft_gradient": "Soft Gradient",
+      "soft_gradient_description": "Modern brand-forward gradient for landing pages and ad creatives.",
+      "marble_pedestal": "Marble Pedestal",
+      "marble_pedestal_description": "Luxury plinth styling for premium beauty and lifestyle products.",
+      "dark_reflection": "Dark Reflection",
+      "dark_reflection_description": "Glossy, cinematic premium background for higher-end product positioning.",
+      "sunlit_home": "Sunlit Home",
+      "sunlit_home_description": "Warm residential setting for lifestyle-focused conversion assets.",
+      "botanical": "Botanical",
+      "botanical_description": "Fresh natural props and calming textures for wellness-oriented scenes."
+    },
+    "shots": {
+      "hero_packshot": "Hero Packshot",
+      "hero_packshot_description": "Centered, fully visible product image optimized for storefront thumbnails and PDP heroes.",
+      "close_up_detail": "Close-up Detail",
+      "close_up_detail_description": "Focus on material, texture, and craftsmanship for premium product storytelling.",
+      "flat_lay": "Flat Lay",
+      "flat_lay_description": "Top-down composition suited to social, marketplaces, and curated collections.",
+      "in_use": "In Use",
+      "in_use_description": "Place the product in a believable usage context to increase desirability."
+    },
+    "aspect_ratios": {
+      "square": "1:1 Square",
+      "portrait_45": "4:5 Social Portrait",
+      "portrait_34": "3:4 Marketplace Portrait",
+      "landscape_169": "16:9 Hero Banner"
+    },
+    "thinking_levels": {
+      "min": "Fast",
+      "auto": "Balanced",
+      "high": "Best Quality"
+    },
+    "status": {
+      "pending": "Waiting for the model to start",
+      "processing": "Generating your product image...",
+      "success": "Image generation completed",
+      "failed": "Generation failed"
+    },
+    "summary": {
+      "style": "Selected style",
+      "background": "Selected background",
+      "aspect_ratio": "Selected ratio"
+    },
+    "generate": "Generate Product Image",
+    "checking_account": "Checking Account...",
+    "loading": "Loading...",
+    "generating": "Generating...",
+    "sign_in_to_generate": "Sign In to Generate Image",
+    "credits_cost": "Cost {credits} credits",
+    "credits_remaining": "Remaining {credits} credits",
+    "buy_credits": "Buy Credits",
+    "progress": "Progress",
+    "generated_images": "Generated Images",
+    "ready_to_generate": "Your generation is in progress. The preview will appear here shortly.",
+    "ready_for_generating": "Ready for Generating",
+    "no_images_generated": "No images yet. Enter your product, choose a visual direction, and generate a polished ecommerce image.",
+    "success": {
+      "generated": "Image generated successfully",
+      "downloaded": "Image downloaded"
+    },
+    "errors": {
+      "timeout": "Image generation timed out. Please try again.",
+      "no_images": "The provider returned no images. Please retry.",
+      "generate_failed": "Generate image failed",
+      "query_failed": "Query task failed: {message}",
+      "insufficient_credits": "Insufficient credits. Please top up to keep creating.",
+      "product_required": "Please tell me what product you want to sell.",
+      "provider_missing": "Provider or model is not configured correctly.",
+      "reference_required": "Please upload at least one product reference image before generating.",
+      "prompt_missing": "The composed prompt is empty. Please add product details first.",
+      "generate_request_failed": "Failed to generate image: {message}",
+      "download_failed": "Failed to download image"
+    }
+  }
+}

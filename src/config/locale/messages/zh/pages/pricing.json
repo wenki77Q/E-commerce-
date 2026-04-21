@@ -1,0 +1,318 @@
+{
+  "metadata": {
+    "title": "价格",
+    "description": "选择适合你的 ProductShot AI 方案"
+  },
+  "page": {
+    "title": "ProductShot AI 价格",
+    "sections": {
+      "pricing": {
+        "id": "pricing",
+        "title": "价格",
+        "description": "选择按次积分包或订阅方案，用于电商商品图生成。",
+        "groups": [
+          {
+            "name": "one-time",
+            "title": "积分包"
+          },
+          {
+            "name": "monthly",
+            "title": "包月",
+            "is_featured": true,
+            "label": "最实用"
+          },
+          {
+            "name": "yearly",
+            "title": "包年"
+          }
+        ],
+        "items": [
+          {
+            "title": "入门积分包",
+            "description": "适合小规模上新和单次商品图补充。",
+            "features_title": "包含",
+            "features": [
+              "120 积分，有效期 30 天",
+              "支持文生商品图",
+              "支持参考图生成",
+              "内置风格、背景和构图预设",
+              "生成结果可直接下载"
+            ],
+            "interval": "one-time",
+            "amount": 4900,
+            "currency": "USD",
+            "price": "$49",
+            "original_price": "$69",
+            "unit": "",
+            "is_featured": false,
+            "tip": "按需充值，适合轻量使用。",
+            "button": {
+              "title": "购买积分",
+              "url": "/#pricing",
+              "icon": "RiFlashlightFill"
+            },
+            "product_id": "starter",
+            "product_name": "ProductShot AI 入门积分包",
+            "credits": 120,
+            "valid_days": 30,
+            "group": "one-time"
+          },
+          {
+            "title": "增长积分包",
+            "description": "适合持续上新和广告素材更新。",
+            "label": "热门",
+            "features_title": "包含入门包能力，此外",
+            "features": [
+              "300 积分，有效期 90 天",
+              "更适合活动期和多 SKU 更新",
+              "覆盖主图、详情页和广告图迭代",
+              "适合增长团队做更多方向测试",
+              "更平衡的按次购买方案"
+            ],
+            "interval": "one-time",
+            "amount": 11900,
+            "currency": "USD",
+            "price": "$119",
+            "original_price": "$149",
+            "unit": "",
+            "is_featured": true,
+            "tip": "适合大多数中小电商团队。",
+            "button": {
+              "title": "购买积分",
+              "url": "/#pricing",
+              "icon": "RiFlashlightFill"
+            },
+            "product_id": "standard",
+            "product_name": "ProductShot AI 增长积分包",
+            "credits": 300,
+            "valid_days": 90,
+            "group": "one-time"
+          },
+          {
+            "title": "工作室积分包",
+            "description": "适合高频迭代和更大商品目录。",
+            "features_title": "包含增长包能力，此外",
+            "features": [
+              "800 积分，有效期 365 天",
+              "更适合多轮活动和全年素材更新",
+              "支持更大批量的商品图生成需求",
+              "更适合多渠道协同团队",
+              "年度内使用节奏更灵活"
+            ],
+            "interval": "one-time",
+            "amount": 24900,
+            "currency": "USD",
+            "price": "$249",
+            "original_price": "$299",
+            "unit": "",
+            "is_featured": false,
+            "tip": "适合需要更大年度预算的团队。",
+            "button": {
+              "title": "购买积分",
+              "url": "/#pricing",
+              "icon": "RiFlashlightFill"
+            },
+            "product_id": "premium",
+            "product_name": "ProductShot AI 工作室积分包",
+            "credits": 800,
+            "valid_days": 365,
+            "group": "one-time"
+          },
+          {
+            "title": "入门版",
+            "description": "适合小团队和稳定上新需求。",
+            "features_title": "包含",
+            "features": [
+              "每月 300 积分",
+              "支持文生图和参考图生成",
+              "适合日常商品图更新",
+              "预设工作流更省时间",
+              "按月计费，更灵活"
+            ],
+            "interval": "month",
+            "amount": 3900,
+            "currency": "USD",
+            "price": "$39",
+            "original_price": "$49",
+            "unit": "/ 月",
+            "is_featured": false,
+            "tip": "适合规律但轻量的内容生产。",
+            "button": {
+              "title": "开始订阅",
+              "url": "/#pricing",
+              "icon": "RiFlashlightFill"
+            },
+            "product_id": "starter-monthly",
+            "product_name": "ProductShot AI 入门版包月",
+            "credits": 300,
+            "valid_days": 30,
+            "group": "monthly",
+            "plan_name": "入门版"
+          },
+          {
+            "title": "增长版",
+            "description": "适合有活动节奏和持续投放需求的品牌。",
+            "label": "热门",
+            "features_title": "包含入门版能力，此外",
+            "features": [
+              "每月 800 积分",
+              "更适合详情页、主图和广告图同步迭代",
+              "支持更多商品和活动方向测试",
+              "适合增长与内容团队协作",
+              "最均衡的月付方案"
+            ],
+            "interval": "month",
+            "amount": 8900,
+            "currency": "USD",
+            "price": "$89",
+            "original_price": "$109",
+            "unit": "/ 月",
+            "is_featured": true,
+            "tip": "最适合大多数成长型电商团队。",
+            "button": {
+              "title": "开始订阅",
+              "url": "/#pricing",
+              "icon": "RiFlashlightFill"
+            },
+            "product_id": "standard-monthly",
+            "product_name": "ProductShot AI 增长版包月",
+            "credits": 800,
+            "valid_days": 30,
+            "group": "monthly",
+            "plan_name": "增长版"
+          },
+          {
+            "title": "规模版",
+            "description": "适合高频产出和更大商品目录的团队。",
+            "features_title": "包含增长版能力，此外",
+            "features": [
+              "每月 2000 积分",
+              "适合持续广告测试和多渠道更新",
+              "支持更高频率的创意迭代",
+              "更适合中大型团队",
+              "满足稳定高产需求"
+            ],
+            "interval": "month",
+            "amount": 16900,
+            "currency": "USD",
+            "price": "$169",
+            "original_price": "$199",
+            "unit": "/ 月",
+            "is_featured": false,
+            "tip": "适合持续高强度使用场景。",
+            "button": {
+              "title": "开始订阅",
+              "url": "/#pricing",
+              "icon": "RiFlashlightFill"
+            },
+            "product_id": "premium-monthly",
+            "product_name": "ProductShot AI 规模版包月",
+            "credits": 2000,
+            "valid_days": 30,
+            "group": "monthly",
+            "plan_name": "规模版"
+          },
+          {
+            "title": "入门版",
+            "description": "适合想降低长期月均成本的小团队。",
+            "features_title": "包含",
+            "features": [
+              "每年 3600 积分",
+              "年付折算更便宜",
+              "适合稳定维护商品目录",
+              "更适合预算可预估的团队",
+              "年度结算更方便"
+            ],
+            "interval": "year",
+            "amount": 34800,
+            "currency": "USD",
+            "price": "$29",
+            "original_price": "$39",
+            "unit": "/ 月",
+            "is_featured": false,
+            "tip": "适合稳定低量使用团队。",
+            "button": {
+              "title": "开始订阅",
+              "url": "/#pricing",
+              "icon": "RiFlashlightFill"
+            },
+            "product_id": "starter-yearly",
+            "product_name": "ProductShot AI 入门版包年",
+            "credits": 3600,
+            "valid_days": 365,
+            "group": "yearly",
+            "plan_name": "入门版"
+          },
+          {
+            "title": "增长版",
+            "description": "适合追求年付性价比和更高稳定产出的品牌。",
+            "label": "年度推荐",
+            "features_title": "包含入门版能力，此外",
+            "features": [
+              "每年 9600 积分",
+              "适合全年活动节奏和上新计划",
+              "覆盖详情页、主图与广告图需求",
+              "更适合中型电商团队",
+              "年度价值最均衡"
+            ],
+            "interval": "year",
+            "amount": 82800,
+            "currency": "USD",
+            "price": "$69",
+            "original_price": "$89",
+            "unit": "/ 月",
+            "is_featured": true,
+            "tip": "大多数团队最值得选的年付方案。",
+            "button": {
+              "title": "开始订阅",
+              "url": "/#pricing",
+              "icon": "RiFlashlightFill"
+            },
+            "product_id": "standard-yearly",
+            "product_name": "ProductShot AI 增长版包年",
+            "credits": 9600,
+            "valid_days": 365,
+            "group": "yearly",
+            "plan_name": "增长版"
+          },
+          {
+            "title": "规模版",
+            "description": "适合全年高频更新和更大体量的团队。",
+            "features_title": "包含增长版能力，此外",
+            "features": [
+              "每年 24000 积分",
+              "适合更大商品目录和多渠道团队",
+              "满足更持续的广告创意测试",
+              "适合高频上新与年度活动运营",
+              "适用于稳定高需求组织"
+            ],
+            "interval": "year",
+            "amount": 166800,
+            "currency": "USD",
+            "price": "$139",
+            "original_price": "$169",
+            "unit": "/ 月",
+            "is_featured": false,
+            "tip": "适合更高强度的全年生产需求。",
+            "button": {
+              "title": "开始订阅",
+              "url": "/#pricing",
+              "icon": "RiFlashlightFill"
+            },
+            "product_id": "premium-yearly",
+            "product_name": "ProductShot AI 规模版包年",
+            "credits": 24000,
+            "valid_days": 365,
+            "group": "yearly",
+            "plan_name": "规模版"
+          }
+        ]
+      }
+    },
+    "show_sections": ["pricing"]
+  },
+  "messages": {
+    "buy_now": "立即购买",
+    "sign_in_to_buy": "登录后购买"
+  }
+}

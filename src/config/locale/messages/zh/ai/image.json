@@ -1,0 +1,136 @@
+{
+  "metadata": {
+    "title": "AI 电商商品图生成器",
+    "description": "通过内置 prompt 模板、背景预设和商业摄影风格，一键生成专业级电商商品图。"
+  },
+  "page": {
+    "title": "AI 电商商品图生成器",
+    "description": "输入你要卖什么，选择风格与背景，快速生成适合电商详情页、投放素材和落地页的专业商品图。"
+  },
+  "generator": {
+    "title": "AI 电商商品图生成器",
+    "description": "围绕电商场景设计，支持风格预设、背景预设、构图类型、画幅比例、清晰度和参考图模式。",
+    "preview_description": "生成完成后，结果会显示在这里。你填写的商品信息和所选预设会共同决定最终的商业商品图 prompt。",
+    "tabs": {
+      "text-to-image": "文生商品图",
+      "image-to-image": "参考图生成"
+    },
+    "form": {
+      "provider": "服务商",
+      "model": "模型",
+      "select_provider": "选择服务商",
+      "select_model": "选择模型",
+      "product_name": "你想卖什么？",
+      "product_name_placeholder": "例如：不锈钢保温杯、香薰蜡烛、蛋白棒礼盒",
+      "product_details": "商品细节",
+      "product_details_placeholder": "补充材质、颜色、包装、表面质感、目标人群，以及你想强化的高级感卖点。",
+      "reference_image": "参考图片",
+      "reference_image_placeholder": "上传商品实拍图，在保留商品外形与包装特征的同时升级整体商业表现",
+      "some_images_failed_to_upload": "有些图片上传失败，请删除后重新上传",
+      "style": "视觉风格",
+      "style_hint": "参考头部产品常见的风格预设设计",
+      "background": "背景方向",
+      "background_hint": "通过按钮快速切换电商常用场景 prompt",
+      "shot": "构图类型",
+      "shot_hint": "根据你的销售渠道选择更合适的画面构图",
+      "aspect_ratio": "画幅比例",
+      "quality": "清晰度",
+      "thinking_level": "推理深度",
+      "extra_requirements": "额外要求",
+      "extra_requirements_placeholder": "可选：补充道具、颜色氛围、节日感、投放平台，或限制条件如不要人物 / 不要杂物。",
+      "prompt_preview": "最终 Prompt 预览",
+      "prompt_preview_hint": "这里展示的是系统根据你的输入和预设自动拼装后的 prompt，再发送给模型生成。",
+      "prompt_too_long": "生成出来的 prompt 太长了，请精简商品细节或额外要求。"
+    },
+    "styles": {
+      "clean_studio": "干净棚拍",
+      "clean_studio_description": "均衡、稳妥、适合大多数电商商品卡和详情页主图。",
+      "luxury_editorial": "高级大片",
+      "luxury_editorial_description": "更强的光影戏剧性和时尚感，适合高客单商品。",
+      "natural_lifestyle": "自然生活方式",
+      "natural_lifestyle_description": "真实、温暖、适合 DTC 品牌与生活化商品展示。",
+      "beauty_minimal": "极简美妆",
+      "beauty_minimal_description": "柔和、克制、适合护肤、美妆、香氛和健康品类。",
+      "tech_premium": "科技高级感",
+      "tech_premium_description": "更强调边缘、反射和材质控制，适合数码与硬件产品。",
+      "food_commercial": "商业美食",
+      "food_commercial_description": "更注重食欲感、包装表现和商业广告质感。"
+    },
+    "backgrounds": {
+      "pure_white": "纯白背景",
+      "pure_white_description": "适合平台主图和标准电商白底图。",
+      "soft_gradient": "柔和渐变",
+      "soft_gradient_description": "更有品牌感，适合落地页和广告素材。",
+      "marble_pedestal": "大理石展台",
+      "marble_pedestal_description": "适合美妆、香氛和高端生活方式产品。",
+      "dark_reflection": "深色反射",
+      "dark_reflection_description": "更偏高级、电影感和奢感的商品呈现。",
+      "sunlit_home": "日光家居",
+      "sunlit_home_description": "适合生活方式、家居和真实使用场景展示。",
+      "botanical": "植物氛围",
+      "botanical_description": "适合自然、健康、护肤和疗愈感产品。"
+    },
+    "shots": {
+      "hero_packshot": "主视觉陈列图",
+      "hero_packshot_description": "商品完整清晰，适合主图、卡片图和详情页首屏。",
+      "close_up_detail": "细节特写",
+      "close_up_detail_description": "突出材质、纹理和工艺，适合强化品质感。",
+      "flat_lay": "俯拍平铺",
+      "flat_lay_description": "适合社媒、电商集合页和整理感更强的呈现。",
+      "in_use": "使用场景图",
+      "in_use_description": "把商品放进真实使用场景，更容易提升转化欲望。"
+    },
+    "aspect_ratios": {
+      "square": "1:1 方图",
+      "portrait_45": "4:5 社媒竖图",
+      "portrait_34": "3:4 电商竖图",
+      "landscape_169": "16:9 横幅图"
+    },
+    "thinking_levels": {
+      "min": "快速",
+      "auto": "平衡",
+      "high": "最佳质量"
+    },
+    "status": {
+      "pending": "等待模型开始处理",
+      "processing": "正在生成你的商品图...",
+      "success": "图片生成完成",
+      "failed": "生成失败"
+    },
+    "summary": {
+      "style": "当前风格",
+      "background": "当前背景",
+      "aspect_ratio": "当前比例"
+    },
+    "generate": "生成商品图",
+    "checking_account": "检查账户中...",
+    "loading": "加载中...",
+    "generating": "生成中...",
+    "sign_in_to_generate": "登录后生成图片",
+    "credits_cost": "消耗 {credits} 积分",
+    "credits_remaining": "剩余 {credits} 积分",
+    "buy_credits": "购买积分",
+    "progress": "进度",
+    "generated_images": "生成结果",
+    "ready_to_generate": "正在为你生成中，结果会很快出现在这里。",
+    "ready_for_generating": "准备生成",
+    "no_images_generated": "还没有生成图片。先输入商品信息并选择风格方向，就可以生成专业商品图。",
+    "success": {
+      "generated": "图片生成成功",
+      "downloaded": "图片已下载"
+    },
+    "errors": {
+      "timeout": "图片生成超时，请重试。",
+      "no_images": "服务商没有返回图片结果，请重试。",
+      "generate_failed": "生成图片失败",
+      "query_failed": "查询任务失败：{message}",
+      "insufficient_credits": "积分不足，请先充值后继续生成。",
+      "product_required": "请先告诉我你要卖什么商品。",
+      "provider_missing": "服务商或模型配置不正确。",
+      "reference_required": "请先上传至少一张商品参考图，再进行生成。",
+      "prompt_missing": "拼装后的 prompt 为空，请先填写商品信息。",
+      "generate_request_failed": "生成图片失败：{message}",
+      "download_failed": "图片下载失败"
+    }
+  }
+}

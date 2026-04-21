@@ -1,0 +1,318 @@
+{
+  "metadata": {
+    "title": "Pricing",
+    "description": "Choose a ProductShot AI plan"
+  },
+  "page": {
+    "title": "ProductShot AI Pricing",
+    "sections": {
+      "pricing": {
+        "id": "pricing",
+        "title": "Pricing",
+        "description": "Choose a credit pack or recurring plan for ecommerce image generation.",
+        "groups": [
+          {
+            "name": "one-time",
+            "title": "Credit Packs"
+          },
+          {
+            "name": "monthly",
+            "title": "Monthly",
+            "is_featured": true,
+            "label": "best value"
+          },
+          {
+            "name": "yearly",
+            "title": "Yearly"
+          }
+        ],
+        "items": [
+          {
+            "title": "Starter Pack",
+            "description": "For quick launches and small catalog refreshes.",
+            "features_title": "Includes",
+            "features": [
+              "120 credits, valid for 30 days",
+              "Text-to-image ecommerce generation",
+              "Reference-image generation",
+              "Preset-driven style and background controls",
+              "Download-ready outputs"
+            ],
+            "interval": "one-time",
+            "amount": 4900,
+            "currency": "USD",
+            "price": "$49",
+            "original_price": "$69",
+            "unit": "",
+            "is_featured": false,
+            "tip": "Pay once and top up only when you need more images.",
+            "button": {
+              "title": "Buy Credits",
+              "url": "/#pricing",
+              "icon": "RiFlashlightFill"
+            },
+            "product_id": "starter",
+            "product_name": "ProductShot AI Starter Pack",
+            "credits": 120,
+            "valid_days": 30,
+            "group": "one-time"
+          },
+          {
+            "title": "Growth Pack",
+            "description": "For active stores running launches and ad refreshes.",
+            "label": "Popular",
+            "features_title": "Everything in Starter, plus",
+            "features": [
+              "300 credits, valid for 90 days",
+              "Faster campaign iteration capacity",
+              "Supports wider catalog experimentation",
+              "Great for PDP, listing, and ad creative refreshes",
+              "Priority usage for heavier weekly workflows"
+            ],
+            "interval": "one-time",
+            "amount": 11900,
+            "currency": "USD",
+            "price": "$119",
+            "original_price": "$149",
+            "unit": "",
+            "is_featured": true,
+            "tip": "A flexible pack for growing ecommerce teams.",
+            "button": {
+              "title": "Buy Credits",
+              "url": "/#pricing",
+              "icon": "RiFlashlightFill"
+            },
+            "product_id": "standard",
+            "product_name": "ProductShot AI Growth Pack",
+            "credits": 300,
+            "valid_days": 90,
+            "group": "one-time"
+          },
+          {
+            "title": "Studio Pack",
+            "description": "For high-volume creative teams and larger catalogs.",
+            "features_title": "Everything in Growth, plus",
+            "features": [
+              "800 credits, valid for 365 days",
+              "Designed for repeated campaign cycles",
+              "Better fit for multi-channel publishing teams",
+              "Supports large seasonal and SKU batches",
+              "Longer credit validity for flexible planning"
+            ],
+            "interval": "one-time",
+            "amount": 24900,
+            "currency": "USD",
+            "price": "$249",
+            "original_price": "$299",
+            "unit": "",
+            "is_featured": false,
+            "tip": "Best for teams that want a larger annual image budget.",
+            "button": {
+              "title": "Buy Credits",
+              "url": "/#pricing",
+              "icon": "RiFlashlightFill"
+            },
+            "product_id": "premium",
+            "product_name": "ProductShot AI Studio Pack",
+            "credits": 800,
+            "valid_days": 365,
+            "group": "one-time"
+          },
+          {
+            "title": "Starter",
+            "description": "For small stores and recurring launch needs.",
+            "features_title": "Includes",
+            "features": [
+              "300 credits every month",
+              "Text-to-image and reference-image generation",
+              "Commercial preset workflow",
+              "Great for weekly listing updates",
+              "Monthly billing flexibility"
+            ],
+            "interval": "month",
+            "amount": 3900,
+            "currency": "USD",
+            "price": "$39",
+            "original_price": "$49",
+            "unit": "/ month",
+            "is_featured": false,
+            "tip": "A simple subscription for steady content production.",
+            "button": {
+              "title": "Start Plan",
+              "url": "/#pricing",
+              "icon": "RiFlashlightFill"
+            },
+            "product_id": "starter-monthly",
+            "product_name": "ProductShot AI Starter Monthly",
+            "credits": 300,
+            "valid_days": 30,
+            "group": "monthly",
+            "plan_name": "Starter"
+          },
+          {
+            "title": "Growth",
+            "description": "For brands with active campaigns and broader SKU coverage.",
+            "label": "Popular",
+            "features_title": "Everything in Starter, plus",
+            "features": [
+              "800 credits every month",
+              "Comfortable room for PDP and ad creative testing",
+              "Better suited to multi-product launch cycles",
+              "A stronger fit for in-house growth teams",
+              "Most balanced recurring plan"
+            ],
+            "interval": "month",
+            "amount": 8900,
+            "currency": "USD",
+            "price": "$89",
+            "original_price": "$109",
+            "unit": "/ month",
+            "is_featured": true,
+            "tip": "The most practical plan for growing ecommerce teams.",
+            "button": {
+              "title": "Start Plan",
+              "url": "/#pricing",
+              "icon": "RiFlashlightFill"
+            },
+            "product_id": "standard-monthly",
+            "product_name": "ProductShot AI Growth Monthly",
+            "credits": 800,
+            "valid_days": 30,
+            "group": "monthly",
+            "plan_name": "Growth"
+          },
+          {
+            "title": "Scale",
+            "description": "For performance teams generating at higher volume every month.",
+            "features_title": "Everything in Growth, plus",
+            "features": [
+              "2000 credits every month",
+              "Built for always-on creative pipelines",
+              "Supports heavier experimentation across channels",
+              "Useful for larger catalogs and ad accounts",
+              "Best for sustained monthly throughput"
+            ],
+            "interval": "month",
+            "amount": 16900,
+            "currency": "USD",
+            "price": "$169",
+            "original_price": "$199",
+            "unit": "/ month",
+            "is_featured": false,
+            "tip": "For teams running continuous high-volume image generation.",
+            "button": {
+              "title": "Start Plan",
+              "url": "/#pricing",
+              "icon": "RiFlashlightFill"
+            },
+            "product_id": "premium-monthly",
+            "product_name": "ProductShot AI Scale Monthly",
+            "credits": 2000,
+            "valid_days": 30,
+            "group": "monthly",
+            "plan_name": "Scale"
+          },
+          {
+            "title": "Starter",
+            "description": "For teams that want lower effective monthly pricing.",
+            "features_title": "Includes",
+            "features": [
+              "3600 credits per year",
+              "Lower effective monthly cost",
+              "Stable option for ongoing catalog maintenance",
+              "Useful for teams with predictable workflows",
+              "Annual commitment, simpler budgeting"
+            ],
+            "interval": "year",
+            "amount": 34800,
+            "currency": "USD",
+            "price": "$29",
+            "original_price": "$39",
+            "unit": "/ month",
+            "is_featured": false,
+            "tip": "Annual pricing for steady, lower-volume teams.",
+            "button": {
+              "title": "Start Plan",
+              "url": "/#pricing",
+              "icon": "RiFlashlightFill"
+            },
+            "product_id": "starter-yearly",
+            "product_name": "ProductShot AI Starter Yearly",
+            "credits": 3600,
+            "valid_days": 365,
+            "group": "yearly",
+            "plan_name": "Starter"
+          },
+          {
+            "title": "Growth",
+            "description": "For brands that want the best annual balance of volume and cost.",
+            "label": "Best Annual Value",
+            "features_title": "Everything in Starter, plus",
+            "features": [
+              "9600 credits per year",
+              "Best value for consistent launch calendars",
+              "Fits ongoing PDP and paid media production",
+              "Better suited to medium-sized ecommerce teams",
+              "Optimized for annual planning"
+            ],
+            "interval": "year",
+            "amount": 82800,
+            "currency": "USD",
+            "price": "$69",
+            "original_price": "$89",
+            "unit": "/ month",
+            "is_featured": true,
+            "tip": "The strongest annual plan for most teams.",
+            "button": {
+              "title": "Start Plan",
+              "url": "/#pricing",
+              "icon": "RiFlashlightFill"
+            },
+            "product_id": "standard-yearly",
+            "product_name": "ProductShot AI Growth Yearly",
+            "credits": 9600,
+            "valid_days": 365,
+            "group": "yearly",
+            "plan_name": "Growth"
+          },
+          {
+            "title": "Scale",
+            "description": "For large teams with high output requirements all year.",
+            "features_title": "Everything in Growth, plus",
+            "features": [
+              "24000 credits per year",
+              "Built for large catalogs and sustained testing",
+              "Works for multiple channels and campaign teams",
+              "Higher throughput for brand and performance use cases",
+              "Best for teams with predictable high demand"
+            ],
+            "interval": "year",
+            "amount": 166800,
+            "currency": "USD",
+            "price": "$139",
+            "original_price": "$169",
+            "unit": "/ month",
+            "is_featured": false,
+            "tip": "Annual scale for larger organizations.",
+            "button": {
+              "title": "Start Plan",
+              "url": "/#pricing",
+              "icon": "RiFlashlightFill"
+            },
+            "product_id": "premium-yearly",
+            "product_name": "ProductShot AI Scale Yearly",
+            "credits": 24000,
+            "valid_days": 365,
+            "group": "yearly",
+            "plan_name": "Scale"
+          }
+        ]
+      }
+    },
+    "show_sections": ["pricing"]
+  },
+  "messages": {
+    "buy_now": "Buy Now",
+    "sign_in_to_buy": "Sign In to Buy"
+  }
+}

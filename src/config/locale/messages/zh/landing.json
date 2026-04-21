@@ -1,0 +1,127 @@
+{
+  "header": {
+    "id": "header",
+    "brand": {
+      "title": "ProductShot AI",
+      "logo": {
+        "src": "/logo.png",
+        "alt": "ProductShot AI",
+        "width": 100,
+        "height": 100
+      },
+      "url": "/"
+    },
+    "nav": {
+      "items": [
+        {
+          "title": "使用流程",
+          "url": "/#usage",
+          "icon": "WandSparkles"
+        },
+        {
+          "title": "功能亮点",
+          "url": "/#features",
+          "icon": "Sparkles"
+        },
+        {
+          "title": "常见问题",
+          "url": "/#faq",
+          "icon": "CircleHelp"
+        }
+      ]
+    },
+    "buttons": [],
+    "user_nav": {
+      "show_name": true,
+      "show_credits": true,
+      "show_sign_out": true,
+      "items": []
+    },
+    "show_sign": false,
+    "show_theme": true,
+    "show_locale": true
+  },
+  "footer": {
+    "id": "footer",
+    "brand": {
+      "title": "ProductShot AI",
+      "description": "面向平台主图、详情页和广告素材的 AI 电商商品图生成工具。把商品信息或参考图更快转成具备销售感的专业视觉。",
+      "logo": {
+        "src": "/logo.png",
+        "alt": "ProductShot AI",
+        "width": 100,
+        "height": 100
+      },
+      "url": "/"
+    },
+    "nav": {
+      "items": [
+        {
+          "title": "产品",
+          "children": [
+            {
+              "title": "使用流程",
+              "url": "/#usage",
+              "target": "_self"
+            },
+            {
+              "title": "功能亮点",
+              "url": "/#features",
+              "target": "_self"
+            },
+            {
+              "title": "常见问题",
+              "url": "/#faq",
+              "target": "_self"
+            }
+          ]
+        },
+        {
+          "title": "使用场景",
+          "children": [
+            {
+              "title": "平台主图",
+              "url": "/#introduce",
+              "target": "_self"
+            },
+            {
+              "title": "广告素材",
+              "url": "/#benefits",
+              "target": "_self"
+            },
+            {
+              "title": "详情页视觉",
+              "url": "/#features",
+              "target": "_self"
+            }
+          ]
+        }
+      ]
+    },
+    "social": {
+      "items": [
+        {
+          "title": "邮箱",
+          "icon": "Mail",
+          "url": "mailto:support@productshot.ai",
+          "target": "_self"
+        }
+      ]
+    },
+    "agreement": {
+      "items": [
+        {
+          "title": "隐私政策",
+          "url": "/privacy-policy"
+        },
+        {
+          "title": "服务条款",
+          "url": "/terms-of-service"
+        }
+      ]
+    },
+    "show_theme": true,
+    "show_locale": true,
+    "show_built_with": false
+  }
+}

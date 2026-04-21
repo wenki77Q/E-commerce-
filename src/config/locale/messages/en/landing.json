@@ -1,0 +1,127 @@
+{
+  "header": {
+    "id": "header",
+    "brand": {
+      "title": "ProductShot AI",
+      "logo": {
+        "src": "/logo.png",
+        "alt": "ProductShot AI",
+        "width": 100,
+        "height": 100
+      },
+      "url": "/"
+    },
+    "nav": {
+      "items": [
+        {
+          "title": "How it Works",
+          "url": "/#usage",
+          "icon": "WandSparkles"
+        },
+        {
+          "title": "Features",
+          "url": "/#features",
+          "icon": "Sparkles"
+        },
+        {
+          "title": "FAQ",
+          "url": "/#faq",
+          "icon": "CircleHelp"
+        }
+      ]
+    },
+    "buttons": [],
+    "user_nav": {
+      "show_name": true,
+      "show_credits": true,
+      "show_sign_out": true,
+      "items": []
+    },
+    "show_sign": false,
+    "show_theme": true,
+    "show_locale": true
+  },
+  "footer": {
+    "id": "footer",
+    "brand": {
+      "title": "ProductShot AI",
+      "description": "AI ecommerce image generation for marketplaces, product detail pages, and ad creatives. Turn product details or reference shots into polished selling visuals in minutes.",
+      "logo": {
+        "src": "/logo.png",
+        "alt": "ProductShot AI",
+        "width": 1024,
+        "height": 1024
+      },
+      "url": "/"
+    },
+    "nav": {
+      "items": [
+        {
+          "title": "Product",
+          "children": [
+            {
+              "title": "How it Works",
+              "url": "/#usage",
+              "target": "_self"
+            },
+            {
+              "title": "Features",
+              "url": "/#features",
+              "target": "_self"
+            },
+            {
+              "title": "FAQ",
+              "url": "/#faq",
+              "target": "_self"
+            }
+          ]
+        },
+        {
+          "title": "Use Cases",
+          "children": [
+            {
+              "title": "Marketplace Listings",
+              "url": "/#introduce",
+              "target": "_self"
+            },
+            {
+              "title": "Campaign Creatives",
+              "url": "/#benefits",
+              "target": "_self"
+            },
+            {
+              "title": "Product Pages",
+              "url": "/#features",
+              "target": "_self"
+            }
+          ]
+        }
+      ]
+    },
+    "social": {
+      "items": [
+        {
+          "title": "Email",
+          "icon": "Mail",
+          "url": "mailto:support@productshot.ai",
+          "target": "_self"
+        }
+      ]
+    },
+    "agreement": {
+      "items": [
+        {
+          "title": "Privacy Policy",
+          "url": "/privacy-policy"
+        },
+        {
+          "title": "Terms of Service",
+          "url": "/terms-of-service"
+        }
+      ]
+    },
+    "show_theme": true,
+    "show_locale": true,
+    "show_built_with": false
+  }
+}
