@@ -1,19 +1,32 @@
-# ShipAny Template Two
+# ProductShot AI
 
-## Getting Started
+AI ecommerce image generator for marketplaces, product pages, and ad creatives.
 
-read [ShipAny Document](https://shipany.ai/docs/quick-start) to start your AI SaaS project.
+## Overview
 
-## Buy Templates
+ProductShot AI helps teams turn product details or reference images into polished ecommerce visuals. The current app is built on the ShipAny scaffold and has already been customized around image generation as the core product flow.
 
-check [ShipAny Templates](https://shipany.ai/templates) to buy Business Templates.
+## Main Experience
 
-## Feedback
+- Homepage hero with an embedded ecommerce image generation panel
+- Multilingual landing page copy tailored for the product positioning
+- Credits, auth, admin settings, and SaaS foundation preserved from the scaffold
+- PostgreSQL-ready configuration for Neon
 
-submit your feedbacks on [Github Issues](https://github.com/shipanyai/shipany-template-two/issues)
+## Development
 
-## LICENSE
+Common commands:
 
-!!! Please do not publicly release ShipAny's Code. Illegal use will be prosecuted
+```bash
+pnpm install
+pnpm dev
+pnpm build
+```
 
-[ShipAny LICENSE](./LICENSE)
+## Deployment
+
+The project is intended to be deployed on Vercel with production environment variables configured in the Vercel project settings.
+
+## Repository
+
+[GitHub Repository](https://github.com/wenki77Q/E-commerce-)
